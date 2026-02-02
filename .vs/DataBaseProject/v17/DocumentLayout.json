@@ -1,0 +1,368 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|c:\\users\\ebru\\onedrive\\masa\u00FCst\u00FC\\databaseproject\\databaseproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|c:\\users\\ebru\\onedrive\\masa\u00FCst\u00FC\\databaseproject\\databaseproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|c:\\users\\ebru\\onedrive\\masa\u00FCst\u00FC\\databaseproject\\databaseproject\\buyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\buyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\agent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\agent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\buyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\buyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\susactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\susactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\favorites.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\favorites.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\advanced.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\advanced.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\estate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\estate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\advanced.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\advanced.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|c:\\users\\ebru\\onedrive\\masa\u00FCst\u00FC\\databaseproject\\databaseproject\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\owner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\estate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\estate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\susactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\susactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\databaseproject\\favorites.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAD5F123-1C4F-44D7-B879-AB15485E8A6C}|DataBaseProject\\DataBaseProject.csproj|solutionrelative:databaseproject\\favorites.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Owner.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Owner.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Owner.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Owner.cs [Tasar\u0131m]",
+              "RelativeToolTip": "DataBaseProject\\Owner.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T09:30:45.259Z",
+              "IsPinned": true,
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Contract.cs",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Contract.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Contract.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Contract.cs",
+              "RelativeToolTip": "DataBaseProject\\Contract.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAawN0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T12:52:00.388Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Form1.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Form1.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Form1.cs",
+              "RelativeToolTip": "DataBaseProject\\Form1.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAlwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T17:34:13.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Form1.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Form1.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "DataBaseProject\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T17:30:44.128Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Buyer.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Buyer.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Buyer.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Buyer.cs [Tasar\u0131m]",
+              "RelativeToolTip": "DataBaseProject\\Buyer.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T17:25:07.328Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Contract.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Contract.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Contract.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Contract.cs [Tasar\u0131m]",
+              "RelativeToolTip": "DataBaseProject\\Contract.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T12:50:14.344Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Dashboard.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Dashboard.cs [Tasar\u0131m]",
+              "RelativeToolTip": "DataBaseProject\\Dashboard.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T14:50:44.689Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Agent.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Agent.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Agent.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Agent.cs [Tasar\u0131m]",
+              "RelativeToolTip": "DataBaseProject\\Agent.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T11:11:30.53Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form2.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Form2.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Form2.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Form2.cs [Tasar\u0131m]",
+              "RelativeToolTip": "DataBaseProject\\Form2.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T15:16:12.77Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Buyer.cs",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Buyer.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Buyer.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Buyer.cs",
+              "RelativeToolTip": "DataBaseProject\\Buyer.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAADwv3cAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T10:28:10.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Advanced.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Advanced.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Advanced.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Advanced.cs [Tasar\u0131m]",
+              "RelativeToolTip": "DataBaseProject\\Advanced.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T15:28:28.891Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Favorites.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Favorites.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Favorites.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Favorites.cs [Tasar\u0131m]",
+              "RelativeToolTip": "DataBaseProject\\Favorites.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T13:21:23.445Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SusActivity.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\SusActivity.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\SusActivity.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\SusActivity.cs [Tasar\u0131m]",
+              "RelativeToolTip": "DataBaseProject\\SusActivity.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T09:45:53.073Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Dashboard.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Dashboard.cs",
+              "RelativeToolTip": "DataBaseProject\\Dashboard.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAhwJoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T15:02:37.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Estate.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Estate.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Estate.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Estate.cs [Tasar\u0131m]",
+              "RelativeToolTip": "DataBaseProject\\Estate.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T08:29:54.916Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Advanced.cs",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Advanced.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Advanced.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Advanced.cs",
+              "RelativeToolTip": "DataBaseProject\\Advanced.cs",
+              "ViewState": "AgIAAE4BAAAAAAAAAAAlwGQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T15:44:07.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Owner.cs",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Owner.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Owner.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Owner.cs",
+              "RelativeToolTip": "DataBaseProject\\Owner.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAASwOAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T09:32:25.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Form2.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Form2.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Form2.cs",
+              "RelativeToolTip": "DataBaseProject\\Form2.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAawJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T20:28:13.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Estate.cs",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Estate.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Estate.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Estate.cs",
+              "RelativeToolTip": "DataBaseProject\\Estate.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAASwOIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T20:27:11.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SusActivity.cs",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\SusActivity.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\SusActivity.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\SusActivity.cs",
+              "RelativeToolTip": "DataBaseProject\\SusActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T09:52:24.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Favorites.cs",
+              "DocumentMoniker": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Favorites.cs",
+              "RelativeDocumentMoniker": "DataBaseProject\\Favorites.cs",
+              "ToolTip": "C:\\Users\\ebru\\OneDrive\\Masa\u00FCst\u00FC\\DataBaseProject\\DataBaseProject\\Favorites.cs",
+              "RelativeToolTip": "DataBaseProject\\Favorites.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T13:28:41.307Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
